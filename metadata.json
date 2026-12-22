@@ -1,0 +1,6 @@
+{
+  "name": "KakuSVG",
+  "description": "中日文 SVG 矢量图表工作室 — 基于千余套出版级矢量模板，支持 Noto Sans SC / JP 字形内嵌、文字转路径、服务端高清 PNG 导出与 AI 自然语言生图。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
