@@ -21,4 +21,4 @@
 
 ## 来源
 
-由 AI Studio 生成初版，司辰派单、小二壮验收维护。AI Studio 项目页：https://ai.studio/apps/d7379dce-607f-466d-b098-6f8fe561df45
+由 AI Studio 生成初版，司辰派单、小二壮验收维护。
