@@ -1,7 +1,8 @@
 {
-  "name": "react-example",
+  "name": "kakusvg",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.1.0",
+  "description": "KakuSVG — 中日文 SVG 图表工作室（基于 svgdiagram-ai 1,073 套模板，Noto Sans SC/JP 子集内嵌、禁则换行、Outline 转路径与服务端高清 PNG 导出）",
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",
